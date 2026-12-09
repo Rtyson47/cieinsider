@@ -1,0 +1,37 @@
+name: Lint
+
+# Report-only: lints HTML and JSON and reports a status check. It never edits
+# or commits files and never blocks the GitHub Pages deploy.
+# On push it lints only the files that changed in that push.
+# Run it by hand (Actions > Lint > Run workflow) to lint the whole site.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: read
+      statuses: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Super-linter
+        # v9.0.0, pinned by commit
+        uses: super-linter/super-linter/slim@2da136927bd4a73596db63044b504547c62cb854
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VALIDATE_ALL_CODEBASE: ${{ github.event_name == 'workflow_dispatch' }}
+          VALIDATE_HTML: true
+          VALIDATE_JSON: true
