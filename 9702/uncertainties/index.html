@@ -1872,6 +1872,51 @@ renderNav();
   <p>Ready to apply these? Switch to the Drill tab above for generated problems with step-by-step solutions, then use the gradient method in the <a href="/9702/p5/linearisation/">Paper 5 linearisation trainer</a> and audit your working with the <a href="/9702/p5/checklist/">Paper 5 checklist</a>. The full method breakdown is in the <a href="/9702/p5/">Paper 5 Planning and Analysis guide</a>, and the <a href="/9702/p5/cheatsheet/">Paper 5 cheatsheet</a> lists every mark type in one reference. On Paper 3, the same error analysis is what the limitations and improvements marks test &mdash; those have their own trainer at <a href="/9702/p3/limitations/">Paper 3 limitations and improvements</a>.</p>
 </section>
 
+<section class="cie-worked" id="common-questions">
+  <h2>Uncertainty questions students ask, answered</h2>
+  <p class="sub">Worst acceptable line, repeated readings, instruments, significant figures</p>
+
+  <div class="wx">
+    <h3>How do you draw the worst acceptable line?</h3>
+    <p>Draw your line of best fit first, with the points balanced either side of it. The worst acceptable line is then the steepest <em>or</em> the shallowest straight line that still passes through every error bar. You only need one of the two.</p>
+    <p class="step">1. Lay a transparent ruler along the best-fit line and rotate it until it is as steep (or as shallow) as it can be while still touching every error bar.</p>
+    <p class="step">2. Draw it and label it, so the examiner can tell your two lines apart. If you draw it dashed, the dashes must cross the error bars.</p>
+    <p class="step">3. Read two points off the worst acceptable line, write the coordinates down, and find its gradient.</p>
+    <p class="step">4. The uncertainty in the gradient is the difference between the two gradients: | best-fit gradient &minus; worst-line gradient |.</p>
+    <p>The June 2026 report on 9702/52 names the slip: some candidates &ldquo;did not consider that the worst acceptable line should be the steepest or shallowest line that passes through all the error bars.&rdquo; And the mark is for visible working: the coordinates you took from the worst line and the subtraction. Example 2 above runs the numbers.</p>
+  </div>
+
+  <div class="wx">
+    <h3>What is the uncertainty when you have repeated readings?</h3>
+    <p>Half the range. A student measures the extension of a spring three times: 12.3 cm, 12.7 cm, 12.4 cm.</p>
+    <p class="step">1. Mean: (12.3 + 12.7 + 12.4) / 3 = 12.47 cm, recorded as 12.5 cm.</p>
+    <p class="step">2. Range: 12.7 &minus; 12.3 = 0.4 cm.</p>
+    <p class="step">3. Absolute uncertainty = half the range = <span class="ans">&plusmn;0.2 cm</span>.</p>
+    <p class="step">4. Percentage uncertainty: (0.2 / 12.5) &times; 100 = <span class="ans">1.6%</span>.</p>
+    <p>Forgetting to halve the range is a named error in the June 2021 report on 9702/31. With only one reading, don&rsquo;t default to the ruler&rsquo;s 1 mm either: when the length is hard to measure, Cambridge expects a realistic estimate. For a spring measured with a ruler (June 2021, 9702/32), 1 mm was not accepted; 2&ndash;3 mm, or half the range of repeated readings, was.</p>
+  </div>
+
+  <div class="wx">
+    <h3>What is the absolute uncertainty of a vernier calliper or micrometer?</h3>
+    <p>For a single reading, use the smallest value the instrument reads to. A vernier calliper that reads to 0.01 cm gives a diameter of 2.46 cm as (2.46 &plusmn; 0.01) cm, a percentage uncertainty of (0.01 / 2.46) &times; 100 = <span class="ans">0.4%</span>. A micrometer screw gauge reading to 0.01 mm works the same way.</p>
+    <p>Record the reading to exactly that precision: no more digits, no fewer. The June 2024 report on 9702/33 credits candidates who stated their readings &ldquo;to the precision of the micrometer screw gauge&rdquo;.</p>
+  </div>
+
+  <div class="wx">
+    <h3>Two thermometers, &plusmn;0.1 &deg;C and &plusmn;0.5 &deg;C: which gives the wider range of possible values?</h3>
+    <p>The one with the larger absolute uncertainty. Say both display 25.0 &deg;C.</p>
+    <p class="step">Thermometer X (&plusmn;0.1 &deg;C): the true value lies between 24.9 &deg;C and 25.1 &deg;C, a spread of 0.2 &deg;C.</p>
+    <p class="step">Thermometer Y (&plusmn;0.5 &deg;C): between 24.5 &deg;C and 25.5 &deg;C, a spread of 1.0 &deg;C.</p>
+    <p><span class="ans">Y</span> gives the wider range. X is the more precise instrument.</p>
+  </div>
+
+  <div class="wx">
+    <h3>How many significant figures is 0.0750 m?</h3>
+    <p><span class="ans">Three</span>: 7, 5 and the final 0. Leading zeros only place the decimal point, so they don&rsquo;t count. The trailing zero does count: it says the length was measured to the nearest 0.0001 m (0.1 mm).</p>
+    <p>That is why you never add a trailing zero your instrument can&rsquo;t read. The November 2023 report on 9702/34 is explicit: a trailing zero added to a ruler reading &ldquo;is not awarded credit as the raw readings must reflect the precision of the ruler used.&rdquo; Calculated values follow the raw data: the June 2021 report on 9702/51 expects them to the same number of significant figures as the data, or one more.</p>
+  </div>
+</section>
+
   <aside class="cie-marked wrap" aria-label="Get a past paper marked">
   <style>
     .cie-marked{max-width:780px;margin:64px auto 0;padding:0;position:relative;z-index:2;}
